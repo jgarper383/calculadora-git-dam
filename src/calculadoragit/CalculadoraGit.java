@@ -6,7 +6,7 @@ package calculadoragit;
 
 /**
  *
- * @author levenic
+ * @author Juan Pedro Garcia Perez
  */
 public class CalculadoraGit {
 
@@ -18,13 +18,29 @@ public class CalculadoraGit {
         int a = 10;
         int b = 5;
         
-        System.out.printf("%.2f", sumar(a,b));
+        System.out.printf("%.2f%n", sumar(a,b));
+        System.out.printf("%.2f%n", restar(a,b));
+        System.out.printf("%.2f%n", multiplicar(a,b));
         
     }
     
     public static double sumar(double num1, double num2){
         
         double resultado = num1 + num2;
+        
+        return resultado;
+    }
+    
+    public static double restar(double num1, double num2){
+        
+        double resultado = num1 - num2;
+        
+        return resultado;
+    }
+    
+    public static double multiplicar(double num1, double num2){
+        
+        double resultado = num1 * num2;
         
         return resultado;
     }
